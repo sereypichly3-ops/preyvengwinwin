@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="./jquery/jquery4.0.0.js"></script>
+  <script src="script.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-inner">
+            <div class="logo">
+                <i class="fa-solid fa-utensils"></i>The Noodles Bug
+            </div>
+            <button class="hamburger" onclick="this.closest('header').querySelector('.nav').classList.toggle('open')">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav">
+                <a href="index.html"><i class="fa-solid fa-house"></i>Home</a>
+                <a href="menu.html"><i class="fa-solid fa-bars"></i>Menu</a>
+                <a href="about.html"><i class="fa-solid fa-circle-info"></i>About</a>
+                <a href="contact.html"><i class="fa-solid fa-address-book"></i>Contact</a>
+                <a href="booking.html"><i class="fa-solid fa-inbox"></i>Booking</a>
+            </div>
+        </div>
+    </header>
+    <!-- <div class="background">
+        <h1>Smoky Spicy Noodles</h1>
+
+
+    </div>
+    <div class="menu">
+        <div class="menu1">
+            <h1>Our Menu</h1>
+        </div>
+        <div class="menu2">
+            <p>At our shop, we don't just fill your stomach; we provide high-performance fuel for your mind. Experience
+                the perfect execution of our house-made, springy noodles tossed in fiery woks, or find comfort in our
+                rich, savory broths simmered overnight. </p><br>
+            <a href="">EXPLORE MENU</a>
+        </div>
+    </div>
+    <div class="img">
+        <div class="img1">
+            <img src="img/p1.jpg" alt="">
+        </div>
+        <div class="img2">
+            <img src="img/p2.jpg" alt="">
+        </div>
+    </div>
+    <div class="txt">
+        <div class="text1">
+            IT'S ALWAYS
+            MORE THAN
+            GOOD NOODLES
+        </div>
+        <div class="text2">
+            <p>Incredible flavor doesn't happen by accident! it's forged in the intense heat of the wok and built on a
+                foundation of meticulously selected spices. Welcome to the ultimate sanctuary for true noodle lovers.
+                Every single dish we serve is a celebration of vibrant textures, smoky aromas, and bold flavors that
+                dance on your palate.</p><br>
+            <a href="">ABOUT US</a>
+        </div>
+    </div>
+    <div>
+        <div class="text3">
+            <p>"If you love spicy food, you need to eat here immediately. You can actually taste the smoky 'wok hei'
+                flavor in the fried noodles. The chili oil they use has the perfect balance of heat and fragrance. This
+                is my new favorite spot downtown!"</p><br>
+            <p>PRIYA M. ★★★★★ GOOGLE REVIEW</p>
+        </div>
+    </div>
+
+    <div class="text4">
+        <h1 class="text5">The Noodles Bug Moments</h1>
+        <a href="">FOLLOW US ON FACEBOOK</a>
+    </div><br><br><br><br>
+    <div class="big-menu">
+        <div>
+            <img src="img/p3.jpg" alt="" title="Check menu for price">
+            <img src="img/p4.jpg" alt="" title="Check menu for price">
+            <img src="img/p5.jpg" alt="" title="Check menu for price">
+            <img src="img/p6.jpg" alt="" title="Check menu for price">
+            <img src="img/p7.jpg" alt="" title="Check menu for price">
+            <img src="img/p8.jpg" alt="" title="Check menu for price">
+            <img src="img/p9.jpg" alt="" title="Check menu for price">
+            <img src="img/p10.jpg" alt="" title="Check menu for price">
+        </div>
+    </div> -->
+    <h1 style="text-align: center; font-size: 40px;  background-color: rgb(218, 218, 218);">Booking</h1>
+    <div class="book">
+        <div class="member">
+            Select Your Member: <br><br>
+            <select name="" id="">
+                <option value="">1Member</option>
+                <option value="">2Member</option>
+                <option value="">3Member</option>
+                <option value="">4Member</option>
+                <option value="">5Member</option>
+                <option value="">6Member</option>
+                <option value="">7Member</option>
+                <option value="">8Member</option>
+                <option value="">9Member</option>
+                <option value="">10Member</option>
+            </select><br><br>
+        </div>
+        <div class="date">
+            Date: <br><br>
+            <input type="date" name="" id="date1"><br><br>
+        </div>
+        <div class="time">
+            Time: <br><br>
+            <input type="time" name="" id="time1"><br><br>
+        </div>
+    </div><hr>
+    <div class="table">
+        <h3>Choose Available Time Slot:</h3><br>
+        <button>12:00PM</button><button>12:30PM</button><button>1:00PM</button><button>1:30PM</button><button>2:00PM</button><button>2:30PM</button><button>3:00PM</button><button>3:30PM</button><button>4:00PM</button><button>4:30PM</button><button>5:00PM</button><button>5:30PM</button><button>6:00PM</button><button>6:30PM</button><button>7:00PM</button><button>7:30PM</button><button>8:00PM</button><button>8:30PM</button><button>9:00PM</button><button>9:30PM</button><button>10:00PM</button>
+
+    </div>
+    <div class="now">
+        <button>Booking Now</button>
+    
+        
+    </div>
+    <div class="footer">
+        <div class="fot1">
+            The Noodles Bug <br><br>
+            <hr>
+            <p>©2026 BIU . All rights reserved.
+                Developed by Sereypich Ly •</p>
+        </div>
+        <div class="fot2">
+            <br><br>
+            Location: Phnom Penh <br>
+            Sangkat Chom Choav <br>
+            Telephone: 123-456-7890 <br>
+            Email: thenoodlesbug@gmail.com <br><br><br>
+
+            Mon-Sun: 12:00 PM - 10:00 PM
+        </div>
+        <div class="fot3"><br>
+            <p>Our Google Map</p><br>
+           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3909.378676912031!2d104.82323099999999!3d11.524670299999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31094fbd312449f5%3A0xaf3393bc9eda7678!2sBELTEI%20International%20University%20(Campus%202%2C%20Chaom%20Chao%20Flyover)!5e0!3m2!1sen!2skh!4v1781070426945!5m2!1sen!2skh" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+</body>
+
+</html>
